@@ -11,7 +11,7 @@
 
 <!-- ✦ INTRODUCTION ✦ -->
 <h1>
-  Hey there, I'm <span>[YOUR_NAME]</span> 👋
+  Hey there, I'm <span>[VISHNUVARTHAN J]</span> 👋
 </h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile+%E2%9C%A8;Passionate+Developer+%26+Tech+Enthusiast;Building+%7C+Learning+%7C+Innovating;Turning+Ideas+into+Reality" alt="Typing SVG"/>
